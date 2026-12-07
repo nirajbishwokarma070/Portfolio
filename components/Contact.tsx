@@ -41,7 +41,7 @@ export default function Contact() {
                   className="flex items-center gap-4 border-b border-border py-5 text-sm text-link transition-colors hover:text-primary"
                 >
                   <Mail size={18} />
-                  Email
+                  Email: {personal.email}
                 </a>
               )}
               {personal.github && (

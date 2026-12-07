@@ -5,7 +5,7 @@ const details = [
   ["Institution", "Birendra Multiple Campus"],
   ["Location", "Nepal"],
   ["Laravel Training", "Softworica – 3 Months"],
-  ["Interest", "Web Development & Software Engineering"],
+  ["Interest", "Web Development"],
 ];
 
 export default function About() {
@@ -20,8 +20,8 @@ export default function About() {
               graduate from Birendra Multiple Campus, Bharatpur, Nepal.
             </p>
             <p>
-              My interest in technology led me to explore programming, web
-              development, and software engineering. I have completed three
+              My interest in technology led me to explore programming and web
+              development. I have completed three
               months of Laravel training at Softworica, where I gained practical
               knowledge of PHP, Laravel, MVC architecture, database management,
               and dynamic web application development.

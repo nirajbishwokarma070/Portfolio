@@ -73,7 +73,7 @@ export const projects: Project[] = [
       "Illustrative gallery with photo credits",
       "Phone, email, and WhatsApp contact links",
     ],
-    technologies: [],
+    technologies: ["Laravel", "PHP", "Blade", "Tailwind CSS", "JavaScript"],
     image: "/images/projects/nova-hospitality-homepage.jpg",
     liveUrl: "https://nova.softworica.com/",
   },

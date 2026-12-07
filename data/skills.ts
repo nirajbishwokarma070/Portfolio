@@ -10,7 +10,7 @@ export const skillCategories: SkillCategory[] = [
   {
     title: "Backend Development",
     icon: Server,
-    skills: ["PHP", "Laravel", "MVC Architecture", "CRUD Operations", "Authentication"],
+    skills: ["PHP", "Laravel", "MVC Architecture", "Authentication"],
   },
   {
     title: "Frontend Development",
@@ -25,6 +25,6 @@ export const skillCategories: SkillCategory[] = [
   {
     title: "Tools & Design",
     icon: Palette,
-    skills: ["Git", "GitHub", "VS Code", "Figma", "Canva", "Vite"],
+    skills: ["Git", "GitHub", "VS Code", "Canva", "Vite"],
   },
 ];

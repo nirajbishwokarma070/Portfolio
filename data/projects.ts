@@ -25,6 +25,7 @@ export const projects: Project[] = [
     ],
     technologies: ["Laravel", "PHP", "SQLite", "Tailwind CSS", "JavaScript"],
     image: "/images/projects/narayani-hotel.svg",
+    liveUrl: "https://niraj.softworica.com/",
   },
   {
     title: "CineGo Movie Ticket Booking",
@@ -55,19 +56,5 @@ export const projects: Project[] = [
     ],
     technologies: ["Laravel", "PHP", "Blade", "Tailwind CSS", "JavaScript"],
     image: "/images/projects/maharaja.svg",
-  },
-  {
-    title: "UI/UX Design Projects",
-    category: "Interface & graphic design",
-    description:
-      "A collection of interface and graphic design work created during a UI/UX and graphic design internship.",
-    features: [
-      "To-Do List application interface",
-      "Weather application interface",
-      "Social media post templates",
-      "Event poster design",
-    ],
-    technologies: ["Figma", "Canva"],
-    image: "/images/projects/uiux-design.svg",
   },
 ];

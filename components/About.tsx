@@ -5,7 +5,6 @@ const details = [
   ["Institution", "Birendra Multiple Campus"],
   ["Location", "Nepal"],
   ["Laravel Training", "Softworica – 3 Months"],
-  ["Internship", "Technology Sewa Pvt. Ltd."],
   ["Interest", "Web Development & Software Engineering"],
 ];
 
@@ -26,12 +25,6 @@ export default function About() {
               months of Laravel training at Softworica, where I gained practical
               knowledge of PHP, Laravel, MVC architecture, database management,
               and dynamic web application development.
-            </p>
-            <p>
-              I also gained internship experience at Technology Sewa Pvt. Ltd.,
-              working in UI/UX and graphic design. During this experience, I
-              worked with Figma and Canva to create user interfaces, application
-              designs, social media templates, and promotional graphics.
             </p>
             <p>
               I enjoy building practical applications, solving technical

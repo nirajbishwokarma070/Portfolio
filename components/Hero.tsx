@@ -49,7 +49,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full rounded-full bg-[#69B88A]" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-[#69B88A]" />
             </span>
-            Open to Junior Developer &amp; Internship Opportunities
+            Open to Junior Developer Opportunities
           </div>
         </div>
 

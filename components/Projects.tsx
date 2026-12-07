@@ -25,7 +25,7 @@ export default function Projects() {
                   alt={`${project.title} project preview`}
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                  className={`${project.imagePosition === "left" ? "object-left" : "object-center"} object-cover transition-transform duration-500 group-hover:scale-[1.02]`}
                 />
               </div>
               <div className="p-6 md:p-7">

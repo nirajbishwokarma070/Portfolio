@@ -1,12 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0B0D12;
-  --secondary-background: #12151D;
-  --primary-text: #F5F5F5;
-  --secondary-text: #A1A1AA;
-  --accent: #8B9CF6;
-  --border: #262A35;
+  --background: #0B1220;
+  --secondary-background: #111C30;
+  --primary-text: #F8FAFC;
+  --secondary-text: #94A3B8;
+  --accent: #3B82F6;
+  --button-hover: #2563EB;
+  --link: #60A5FA;
+  --project-card: #111C30;
+  --footer-background: #080E19;
+  --border: #263449;
 }
 
 @theme inline {
@@ -15,6 +19,10 @@
   --color-secondary-bg: var(--secondary-background);
   --color-primary: var(--primary-text);
   --color-accent: var(--accent);
+  --color-button-hover: var(--button-hover);
+  --color-link: var(--link);
+  --color-project-card: var(--project-card);
+  --color-footer: var(--footer-background);
   --color-border: var(--border);
   --color-secondary-text: var(--secondary-text);
   --font-sans: var(--font-geist-sans);
@@ -37,7 +45,7 @@ body {
 }
 
 ::selection {
-  background: rgba(139, 156, 246, 0.28);
+  background: rgba(59, 130, 246, 0.28);
   color: var(--primary-text);
 }
 

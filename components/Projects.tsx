@@ -17,7 +17,7 @@ export default function Projects() {
           {projects.map((project, index) => (
             <article
               key={project.title}
-              className="group overflow-hidden border border-border bg-secondary-bg/40 transition-transform duration-300 hover:-translate-y-1"
+              className="group overflow-hidden border border-border bg-project-card transition-transform duration-300 hover:-translate-y-1"
             >
               <div className="relative aspect-[16/10] overflow-hidden border-b border-border">
                 <Image
@@ -58,7 +58,7 @@ export default function Projects() {
                         href={project.githubUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-accent"
+                        className="inline-flex items-center gap-2 text-sm font-medium text-link hover:text-primary"
                       >
                         <GitBranch size={16} /> GitHub
                       </a>
@@ -68,7 +68,7 @@ export default function Projects() {
                         href={project.liveUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-accent"
+                        className="inline-flex items-center gap-2 text-sm font-medium text-link hover:text-primary"
                       >
                         <ExternalLink size={16} /> Live Demo
                       </a>

@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[760px] items-center pt-16 md:min-h-screen"
+      className="relative flex min-h-[760px] items-center bg-background pt-16 md:min-h-screen"
     >
       <div className="mx-auto grid w-full max-w-6xl gap-12 px-5 py-20 md:grid-cols-[1.08fr_0.92fr] md:items-center md:px-8 md:py-24">
         <div className="reveal">
@@ -29,7 +29,7 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="#projects"
-              className="inline-flex h-12 items-center gap-2 rounded-md bg-accent px-5 text-sm font-semibold text-[#0B0D12] transition-transform hover:-translate-y-0.5"
+              className="inline-flex h-12 items-center gap-2 rounded-md bg-accent px-5 text-sm font-semibold text-[#0B0D12] transition-colors hover:bg-button-hover"
             >
               View My Work
               <ArrowRight size={17} />
@@ -37,7 +37,7 @@ export default function Hero() {
             <a
               href="/resume.pdf"
               download
-              className="inline-flex h-12 items-center gap-2 rounded-md border border-border px-5 text-sm font-semibold text-primary transition-colors hover:border-accent hover:text-accent"
+              className="inline-flex h-12 items-center gap-2 rounded-md border border-border px-5 text-sm font-semibold text-primary transition-colors hover:border-link hover:text-link"
             >
               <Download size={17} />
               Download CV
@@ -56,7 +56,7 @@ export default function Hero() {
         <div className="relative mx-auto w-full max-w-[420px] reveal md:mx-0 md:ml-auto">
           <div className="aspect-[4/5] overflow-hidden rounded-lg border border-border bg-secondary-bg">
             <div className="relative flex h-full items-center justify-center">
-              <div className="absolute inset-0 bg-[linear-gradient(145deg,#171B25_0%,#10131A_100%)]" />
+              <div className="absolute inset-0 bg-[linear-gradient(145deg,#0B1220_0%,#080E19_100%)]" />
               <div className="relative text-center">
                 <div className="mx-auto grid h-28 w-28 place-items-center rounded-full border border-border bg-background text-3xl font-semibold text-accent">
                   NB

@@ -42,10 +42,8 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b transition-all ${
-        scrolled
-          ? "border-border bg-background/95 backdrop-blur"
-          : "border-transparent bg-background/70"
+      className={`fixed inset-x-0 top-0 z-50 border-b bg-background transition-all ${
+        scrolled ? "border-border backdrop-blur" : "border-transparent"
       }`}
     >
       <nav
@@ -66,7 +64,7 @@ export default function Navbar() {
               key={id}
               href={`#${id}`}
               className={`nav-link text-sm transition-colors ${
-                active === id ? "text-primary" : "text-secondary hover:text-primary"
+                active === id ? "text-link" : "text-secondary hover:text-link"
               }`}
             >
               {label}
@@ -74,7 +72,7 @@ export default function Navbar() {
           ))}
           <a
             href="/resume.pdf"
-            className="rounded-md border border-border px-4 py-2 text-sm font-medium text-primary transition-colors hover:border-accent hover:text-accent"
+            className="rounded-md border border-border px-4 py-2 text-sm font-medium text-primary transition-colors hover:border-link hover:text-link"
             download
           >
             Resume
@@ -105,7 +103,7 @@ export default function Navbar() {
                 href={`#${id}`}
                 onClick={closeMenu}
                 className={`border-b border-border py-3 text-sm ${
-                  active === id ? "text-accent" : "text-secondary"
+                  active === id ? "text-link" : "text-secondary hover:text-link"
                 }`}
               >
                 {label}
@@ -114,7 +112,7 @@ export default function Navbar() {
             <a
               href="/resume.pdf"
               onClick={closeMenu}
-              className="mt-4 flex h-11 items-center justify-center rounded-md border border-accent text-sm font-medium text-accent"
+              className="mt-4 flex h-11 items-center justify-center rounded-md border border-link text-sm font-medium text-link"
               download
             >
               Download CV

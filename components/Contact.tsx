@@ -38,7 +38,7 @@ export default function Contact() {
               {personal.email && (
                 <a
                   href={`mailto:${personal.email}`}
-                  className="flex items-center gap-4 border-b border-border py-5 text-sm text-secondary transition-colors hover:text-accent"
+                  className="flex items-center gap-4 border-b border-border py-5 text-sm text-link transition-colors hover:text-primary"
                 >
                   <Mail size={18} />
                   Email
@@ -49,7 +49,7 @@ export default function Contact() {
                   href={personal.github}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-4 border-b border-border py-5 text-sm text-secondary transition-colors hover:text-accent"
+                  className="flex items-center gap-4 border-b border-border py-5 text-sm text-link transition-colors hover:text-primary"
                 >
                   <Link2 size={18} />
                   GitHub
@@ -60,7 +60,7 @@ export default function Contact() {
                   href={personal.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-4 border-b border-border py-5 text-sm text-secondary transition-colors hover:text-accent"
+                  className="flex items-center gap-4 border-b border-border py-5 text-sm text-link transition-colors hover:text-primary"
                 >
                   <Link2 size={18} />
                   LinkedIn
@@ -114,7 +114,7 @@ export default function Contact() {
             </label>
             <button
               type="submit"
-              className="h-12 rounded-md bg-accent px-6 text-sm font-semibold text-[#0B0D12] transition-transform hover:-translate-y-0.5 sm:w-fit"
+              className="h-12 rounded-md bg-accent px-6 text-sm font-semibold text-[#0B0D12] transition-colors hover:bg-button-hover sm:w-fit"
             >
               Send Message
             </button>

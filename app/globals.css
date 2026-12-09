@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0B1220;
+  --background: #0B1120;
   --secondary-background: #111C30;
   --primary-text: #F8FAFC;
   --secondary-text: #94A3B8;
@@ -35,7 +35,13 @@ html {
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(59, 130, 246, 0.07), transparent 55%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+  background-position: center top, 0 0;
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 720px, 180px 180px;
   color: var(--primary-text);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
@@ -51,6 +57,33 @@ body {
 
 .section-border {
   border-top: 1px solid var(--border);
+}
+
+#home {
+  isolation: isolate;
+}
+
+#home::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse at 18% 24%, rgba(59, 130, 246, 0.2), transparent 42%),
+    radial-gradient(ellipse at 78% 62%, rgba(139, 92, 246, 0.15), transparent 40%),
+    radial-gradient(ellipse at 52% 96%, rgba(59, 130, 246, 0.09), transparent 42%);
+  background-size: 150% 150%;
+  animation: gradient-mesh-drift 26s ease-in-out infinite alternate;
+  content: "";
+  pointer-events: none;
+}
+
+#about,
+#skills,
+#projects {
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(59, 130, 246, 0.035), transparent 58%),
+    radial-gradient(circle, rgba(148, 163, 184, 0.1) 0.7px, transparent 0.85px);
+  background-size: auto, 24px 24px;
 }
 
 .nav-link {
@@ -75,6 +108,15 @@ body {
 
 .reveal {
   animation: reveal 700ms ease-out both;
+}
+
+@keyframes gradient-mesh-drift {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
 }
 
 @keyframes reveal {

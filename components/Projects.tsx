@@ -22,8 +22,9 @@ export default function Projects() {
               <div className="relative aspect-[16/10] overflow-hidden border-b border-border">
                 <Image
                   src={project.image}
-                  alt={`${project.title} project preview`}
+                  alt={`${project.title} hero section preview`}
                   fill
+                  preload={index === 0}
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className={`${project.imagePosition === "left" ? "object-left" : "object-center"} object-cover transition-transform duration-500 group-hover:scale-[1.02]`}
                 />

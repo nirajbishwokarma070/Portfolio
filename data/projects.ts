@@ -25,8 +25,8 @@ export const projects: Project[] = [
       "Booking status tracking",
     ],
     technologies: ["Laravel", "PHP", "SQLite", "Tailwind CSS", "JavaScript"],
-    image: "/images/projects/narayani-hotel-hero-v2.png",
-    imagePosition: "left",
+    image: "/images/projects/narayani-hotel-homepage.jpg",
+    imagePosition: "center",
     liveUrl: "https://niraj.softworica.com/",
   },
   {
